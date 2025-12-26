@@ -1,0 +1,32 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Panel de Eventos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Gestión de Eventos</ion-card-title>
+      <ion-card-subtitle>
+        Crea y administra tus eventos fácilmente
+      </ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-button expand="block" routerLink="/add-event">
+        Crear nuevo evento
+      </ion-button>
+
+      <ion-button
+        expand="block"
+        fill="outline"
+        routerLink="/events"
+        class="ion-margin-top">
+        Ver eventos existentes
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

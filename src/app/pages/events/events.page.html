@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Eventos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card *ngFor="let event of events">
+    <ion-card-header>
+      <ion-card-title>{{ event.nombre }}</ion-card-title>
+      <ion-card-subtitle>{{ event.fecha }}</ion-card-subtitle>
+    </ion-card-header>
+  </ion-card>
+
+  <ion-text *ngIf="events.length === 0" class="ion-text-center">
+    No hay eventos registrados
+  </ion-text>
+
+</ion-content>

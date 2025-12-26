@@ -1,0 +1,35 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Nuevo Evento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-content>
+
+      <ion-item fill="outline">
+        <ion-label position="floating">Nombre del evento</ion-label>
+        <ion-input [(ngModel)]="nombre"></ion-input>
+      </ion-item>
+
+      <ion-item fill="outline" class="ion-margin-top">
+        <ion-label position="floating">Fecha</ion-label>
+        <ion-input type="date" [(ngModel)]="fecha"></ion-input>
+      </ion-item>
+
+      <ion-button
+        expand="block"
+        class="ion-margin-top"
+        (click)="guardarEvento()">
+        Guardar evento
+      </ion-button>
+
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

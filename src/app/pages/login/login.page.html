@@ -1,0 +1,32 @@
+<ion-header>
+  <ion-toolbar color="secondary">
+    <ion-title class="title-center">Iniciar sesión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="login-content">
+
+  <div class="login-card">
+
+    <ion-text class="welcome-text">
+      <h2>Bienvenido/a</h2>
+      <p>Ingresa tus datos para continuar</p>
+    </ion-text>
+
+    <ion-item lines="none" class="custom-item">
+      <ion-label position="floating">Usuario</ion-label>
+      <ion-input [(ngModel)]="username"></ion-input>
+    </ion-item>
+
+    <ion-item lines="none" class="custom-item">
+      <ion-label position="floating">Contraseña</ion-label>
+      <ion-input type="password" [(ngModel)]="password"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" class="login-button" (click)="login()" shape="round" color="primary" aria-label="Iniciar sesión">
+      Entrar
+    </ion-button>
+
+  </div>
+
+</ion-content>
